@@ -4,12 +4,13 @@ import { getStorage } from "firebase/storage";
 import { getFirestore } from "firebase/firestore";
 
 const firebaseConfig = {
-  apiKey: process.env.REACT_APP_FIREBASE_KEY,
-  authDomain: "chat-ab746.firebaseapp.com",
-  projectId: "chat-ab746",
-  storageBucket: "chat-ab746.appspot.com",
+  apiKey: "AIzaSyAbKe35nJQNEZwdkrLcfiidiIJbatFNoto",
+  authDomain: "real-time-chat-applicati-abcd3.firebaseapp.com",
+  projectId: "real-time-chat-applicati-abcd3",
+  storageBucket: "real-time-chat-applicati-abcd3.firebasestorage.app",
   messagingSenderId: "901216368405",
-  appId: "1:901216368405:web:8ec942ee51611df5c49b1c",
+  appId: "476588531025",
+   measurementId: "G-K0RWJQ24VM"
 };
 
 // Initialize Firebase
